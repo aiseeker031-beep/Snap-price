@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">SnapPrice</string>
+    <string name="app_tagline">Scan • Discover • Compare</string>
+
+    <!-- Permissions & Privacy -->
+    <string name="camera_permission_title">Live AR Scanner Access</string>
+    <string name="camera_permission_rationale">SnapPrice uses your rear camera to detect everyday objects in real time and estimate current market prices. Live camera video is never recorded or uploaded—only cropped object snapshots are sent when AI identification runs.</string>
+    <string name="camera_permission_grant_cta">Enable Rear Camera</string>
+    <string name="camera_permission_denied_hint">Camera access was declined. Enable Camera in Android App Settings, or scan photos from your gallery instead.</string>
+    <string name="open_app_settings">Open Settings</string>
+    <string name="scan_from_gallery">Scan Photo from Gallery</string>
+
+    <!-- Scanner HUD -->
+    <string name="status_scanning_none">Point camera at objects…</string>
+    <string name="status_scanning_count">Scanning… %1$d objects found</string>
+    <string name="status_scanning_single">Scanning… 1 object found</string>
+    <string name="status_analyzing_ai">Identifying with Gemini AI…</string>
+    <string name="status_paused">Scanning paused</string>
+    <string name="action_gallery">Gallery</string>
+    <string name="action_flash">Flash</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_scan_mode">Scan Mode</string>
+    <string name="action_photo_scan">Photo</string>
+    <string name="action_deep_scan">Scan Frame</string>
+    <string name="action_manual_search">Manual Search</string>
+    <string name="action_history">Scan History</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- Pricing & Detail -->
+    <string name="badge_ai_estimate">AI-Generated Estimate</string>
+    <string name="badge_verified_listing">Verified Live Market</string>
+    <string name="badge_category_estimate">General Category Estimate</string>
+    <string name="price_estimate_disclaimer">Indicative AI market estimate—not a verified live store listing. Tap a retailer below or configure a live shopping API proxy in Settings to verify live store prices.</string>
+    <string name="label_lowest">Lowest</string>
+    <string name="label_average">Average</string>
+    <string name="label_highest">Highest</string>
+    <string name="label_brand_model">Brand &amp; Model</string>
+    <string name="label_condition">Condition</string>
+    <string name="label_approx_size">Approx. Size</string>
+    <string name="label_confidence">Confidence</string>
+    <string name="label_price_source">Price Source</string>
+    <string name="label_last_updated">Last Updated</string>
+    <string name="label_similar_products">Similar Products</string>
+    <string name="label_price_comparison">Market Comparison &amp; Retailers</string>
+    <string name="action_save_item">Save</string>
+    <string name="action_saved_item">Saved</string>
+    <string name="action_share">Share</string>
+    <string name="action_search_online">Search Online</string>
+    <string name="action_refresh_price">Refresh</string>
+
+    <!-- History & Settings -->
+    <string name="tab_all_scans">All Scans</string>
+    <string name="tab_saved_items">Saved Items</string>
+    <string name="history_empty_title">No scanned objects yet</string>
+    <string name="history_empty_subtitle">Point SnapPrice at items around you or pick a photo from your gallery to discover prices.</string>
+    <string name="saved_empty_title">No saved items yet</string>
+    <string name="saved_empty_subtitle">Tap Save on any detected object to keep track of its estimated value and retailer links.</string>
+    <string name="settings_title">Settings</string>
+    <string name="manual_search_title">Search Product Price</string>
+    <string name="manual_search_hint">e.g. Samsung Galaxy S24, Sony WH-1000XM5, Office Chair</string>
+</resources>

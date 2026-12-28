@@ -1,0 +1,6 @@
+{
+  "name": "SnapPrice",
+  "description": "AI real-time object scanner and price finder with live AR overlays, multi-object detection, and market price comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer rounded emerald scanner viewfinder frame inside 66dp safe zone (24..84) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,27 L42,27 M66,27 L74,27 C78,27 81,30 81,34 L81,42 M81,66 L81,74 C81,78 78,81 74,81 L66,81 M42,81 L34,81 C30,81 27,78 27,74 L27,66 M27,42 L27,34 C27,30 30,27 34,27"
+        android:strokeColor="#10E87C"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="6" />
+    <!-- Central camera lens ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,41 A13,13 0 1,1 53.99,41 Z"
+        android:strokeColor="#10E87C"
+        android:strokeWidth="5.5" />
+    <!-- Inner emerald scan core -->
+    <path
+        android:fillColor="#34F59B"
+        android:pathData="M54,49.5 A4.5,4.5 0 1,1 53.99,49.5 Z" />
+    <!-- Top-right viewfinder shutter dot -->
+    <path
+        android:fillColor="#10E87C"
+        android:pathData="M71,37 A3,3 0 1,1 70.99,37 Z" />
+</vector>
